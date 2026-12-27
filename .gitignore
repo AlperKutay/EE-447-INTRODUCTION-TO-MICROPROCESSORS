@@ -1,0 +1,6 @@
+# Keil outputs
+Objects/
+Listings/
+*.uvguix.*
+*.bak
+.idea/
